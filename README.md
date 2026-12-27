@@ -1,28 +1,36 @@
-# Hi 👋, I'm Ahmed Karkach
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/signature-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/signature-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
+  <img src="assets/signature-light.svg" width="100%" alt="Ahmed Karkach. Chaque lettre répétée du nom est un contour relié à la première, comme une clé étrangère.">
+</picture>
 
-### Junior Full Stack Web Developer (Frontend & Backend)
+# Du schéma SQL à l’interface
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=med4py" alt="med4py" /></a> </p>
+Je suis étudiant en développement web full stack à l’OFPPT de Marrakech.
 
-- 🔭 I'm currently working on **Building full stack web applications with frontend and backend technologies**
+**Je cherche un stage full stack d’un mois ou plus, à partir de mars ou avril 2027.**
 
-- 🌱 I'm currently learning **Frontend and backend development, including databases and server-side programming**
+<a href="mailto:ahmedkarkach@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="36" alt="M’écrire"></picture></a>
+<a href="https://www.linkedin.com/in/ahmedkarkach"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
+<a href="CV-Ahmed-Karkach-FR.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cv-dark.svg"><img src="assets/btn-cv-light.svg" height="36" alt="Mon CV (PDF)"></picture></a>
 
-- 👯 I'm looking to collaborate on **Frontend and backend web development projects**
+<a href="https://github.com/med4py/language-school-management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecole-dark.svg"><img src="assets/ecole-light.svg" width="100%" alt="École de langues : page d’accueil avec la liste des cours, tableau de bord administrateur, et la table inscriptions reliée aux tables etudiants et cours."></picture></a>
 
-- 🤝 I'm looking for help with **Improving my backend skills and system design**
+Une application pour gérer les cours d’une école. L’étudiant demande une inscription et suit son statut. L’administrateur gère les cours, confirme les demandes et note les paiements.
 
-- 💬 Ask me about **Frontend (HTML, CSS, JavaScript) and backend development (PHP, SQL)**
+Quand il reste une seule place, deux demandes simultanées ne peuvent pas la prendre toutes les deux : l’inscription passe par une transaction qui verrouille le cours.
 
-- 📫 How to reach me **ahmedkarkach@gmail.com**
+Projet d’études, réalisé seul. PHP sans framework, PDO, MySQL, Bootstrap. [Voir le code](https://github.com/med4py/language-school-management)
 
-- ⚡ Fun fact **I enjoy building both the frontend and backend of web applications**
+<a href="https://github.com/med4py/devtrack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/devtrack-dark.svg"><img src="assets/devtrack-light.svg" width="100%" alt="DevTrack : tableau de bord avec le nombre de tâches par statut, les tâches récentes et la progression par sujet, avec des données de démonstration."></picture></a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/med4py" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="med4py" height="30" width="40" /></a>
-</p>
+Un tableau de bord pour suivre ses tâches et ses sujets d’apprentissage, avec recherche, filtres, statistiques et thème sombre. Les données restent dans le navigateur.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/bootstrap" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bootstrap" alt="bootstrap" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flask" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/laravel" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=laravel" alt="laravel" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/photoshop" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=photoshop" alt="photoshop" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/php" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=php" alt="php" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a></p>
+Projet personnel, réalisé seul. React, React Router, Context API, Vite, Bootstrap. [Voir le code](https://github.com/med4py/devtrack)
 
+## En cours
+
+**AutoFourrière**, projet de fin d’études en équipe de 4, avec Laravel, React et MySQL.
+
+**Outils :** PHP, Laravel, MySQL, JavaScript, React, Bootstrap, Tailwind CSS, HTML, CSS, Git.
